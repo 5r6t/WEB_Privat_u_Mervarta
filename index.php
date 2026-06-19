@@ -78,8 +78,8 @@ function create_app_title(string $title, int ...$capacity)
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
     <meta charset="UTF-8">
     <title>Privát u Mervarta</title>
-    <link rel="stylesheet" href="styles/style.css">
-    <link rel="stylesheet" href="styles/flickity.css">
+    <link rel="stylesheet" href="styles/style.min.css">
+    <link rel="stylesheet" href="styles/flickity.min.css">
 
     <link rel="icon" href="sources/icons&bgs/favicon.ico">
     <meta name="viewport" content="width=device-width">
@@ -92,7 +92,7 @@ function create_app_title(string $title, int ...$capacity)
 
     <meta name="description"
         content="Affordable private accommodation in a serene location. Prices start at 25€, with a capacity of 9 upstairs and 7 downstairs. Ideal for families and groups.">
-
+    <meta name="google-site-verification" content="ieI1HE7qbtJ7r7BL-Hz3fiSiCEYQfUUNi_v_MREVVzA" />
     <link rel="preload" fetchpriority="high" as="image" href="sources/photos/app_outside1.webp" type="image/webp">
     <link rel="preload" fetchpriority="high" as="image" href="sources/photos/app_outside2.webp" type="image/webp">
     <link rel="preload" fetchpriority="high" as="image" href="sources/photos/app_outside3.webp" type="image/webp">
@@ -237,8 +237,8 @@ function create_app_title(string $title, int ...$capacity)
         </span>
     </footer>
 </body>
-<script src="scripts/flickity.pkgd.js"></script>
-<script src="scripts/fullscreen.js"></script>
-<script src="scripts/script.js"></script>
+<script src="scripts/flickity.pkgd.min.js"></script>
+<script src="scripts/fullscreen.min.js"></script>
+<script src="scripts/script.min.js"></script>
 
 </html>
