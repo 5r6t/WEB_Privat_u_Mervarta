@@ -91,8 +91,9 @@ function create_app_title(string $title, int ...$capacity)
     </noscript>
 
     <meta name="description"
-        content="Affordable private accommodation in a serene location. Prices start at 25€, with a capacity of 9 upstairs and 7 downstairs. Ideal for families and groups.">
+        content="Affordable private accommodation in a close to High Tatras. It is located in Mengusovce with prices starting at 25€. With a capacity of 9 upstairs and 7 downstairs, it is ideal for families and groups.">
     <meta name="google-site-verification" content="ieI1HE7qbtJ7r7BL-Hz3fiSiCEYQfUUNi_v_MREVVzA" />
+    <link rel="canonical" href="http://www.mvt.sk/ubytovanie/">
     <link rel="preload" fetchpriority="high" as="image" href="sources/photos/app_outside1.webp" type="image/webp">
     <link rel="preload" fetchpriority="high" as="image" href="sources/photos/app_outside2.webp" type="image/webp">
     <link rel="preload" fetchpriority="high" as="image" href="sources/photos/app_outside3.webp" type="image/webp">
@@ -101,10 +102,10 @@ function create_app_title(string $title, int ...$capacity)
     <meta property="og:description"
         content="Private accommodation in Mengusovce near the High Tatras, suitable for families and groups.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="http://mvt.sk/ubytovanie/">
+    <meta property="og:url" content="http://www.mvt.sk/ubytovanie/">
     <meta property="og:site_name" content="Privát u Mervarta">
     <meta property="og:locale" content="sk_SK, en_US">
-    <meta property="og:image" content="http://mvt.sk/ubytovanie/sources/photos/ogLogo.jpg">
+    <meta property="og:image" content="http://www.mvt.sk/ubytovanie/sources/photos/ogLogo.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Privát u Mervarta accommodation exterior">

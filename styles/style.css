@@ -91,10 +91,13 @@ body::before {
   content: "";
   position: fixed;
   inset: -12px;
-  background-image: url("../sources/photos/bg.jpg");
+  background-image: url("../sources/icons&bgs/bg.webp");
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  background-size: 100% 100%;
   filter: blur(6px);
   z-index: -1;
-}
+ }
 
 main {
   margin-top: 10px;

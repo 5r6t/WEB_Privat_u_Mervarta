@@ -1,0 +1,13 @@
+RewriteEngine On
+
+# 1. non-www -> www
+RewriteCond %{HTTP_HOST} ^mvt\.sk$ [NC]
+RewriteRule ^ http://www.mvt.sk%{REQUEST_URI} [R=301,L]
+
+# index.html -> /ubytovanie/
+RewriteCond %{THE_REQUEST} \s/+ubytovanie/index\.html[?\s] [NC]
+RewriteRule ^index\.html$ http://www.mvt.sk/ubytovanie/ [R=301,L]
+
+# index.php -> /ubytovanie/
+RewriteCond %{THE_REQUEST} \s/+ubytovanie/index\.php[?\s] [NC]
+RewriteRule ^index\.php$ http://www.mvt.sk/ubytovanie/ [R=301,L]
