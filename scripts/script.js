@@ -83,6 +83,7 @@ const translations = {
     "price_child": "za dieťa/noc (do 12 rokov)",
     "apt_down_title": "Apartmán na prízemí",
     "apt_up_title": "Apartmán na poschodí",
+    "holiday_pricing" : "Upozornenie: Cena pobytu počas Vianoc a Silvestra je 35 € / osoba / noc (dieťa 25 €)",
     "names": "Natália Mervartová, prípadne Mária Mervartová ",
     "phone": "Telefónne číslo:",
     "coords": "Adresa: Mengusovce  74\nPSČ: 059 36\nGPS súradnice penziónu:\nZemepisná dĺžka: 20°08'24 E\nZemepisná šírka: 49°04'19\nNadmorská výška: 817 m",
@@ -110,7 +111,7 @@ const translations = {
     "price_child": "per child/night (up to 12 years)",
     "apt_down_title": "Ground floor apartment",
     "apt_up_title": "Top floor apartment",
-
+    "holiday_pricing" : "Notice: Christmas/New Year’s Eve rate is €35 per person/night (€25 per child).",
     "names": "Natália Mervartová, or Mária Mervartová ",
     "phone": "Phone number:",
     "coords": "Address: Mengusovce 74\nPostal code: 059 36\nGPS coordinates of the guesthouse:\nLongitude: 20°08'24 E\nLatitude: 49°04'19 N\nElevation: 817m",

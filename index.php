@@ -159,7 +159,9 @@ function create_app_title(string $title, int ...$capacity)
                 <?php create_app_title("Apartmán na poschodí", 4, 2, 3) ?>
                 <?php create_carousel_from($carousel_up) ?>
 
-                <p data-translate="app_up">Apartmán na poschodí má 3 izby, kuchyňu a kúpeľňu. Jedna z izieb má priestranný balkón. K dispozícii je možnosť prístelky. Každá izba je vybavená manželskou posteľou, smart televíziou a samostatnými lôžkami podľa potreby.</p>
+                <p data-translate="app_up">Apartmán na poschodí má 3 izby, kuchyňu a kúpeľňu. Jedna z izieb má
+                    priestranný balkón. K dispozícii je možnosť prístelky. Každá izba je vybavená manželskou posteľou,
+                    smart televíziou a samostatnými lôžkami podľa potreby.</p>
 
                 <?php create_app_title("Apartmán na prízemí", 4, 3) ?>
                 <?php create_carousel_from($carousel_down) ?>
@@ -173,7 +175,7 @@ function create_app_title(string $title, int ...$capacity)
             <h2 data-translate="nav-pricing" id="price_jmp" class="anchor">Cenník</h2>
             <div id="price_flex">
                 <div class="price_tag">
-                    <span class="price_amm">26€</span> <span data-translate="price_1">za osobu/noc - pobyt na 1
+                    <span class="price_amm">30€</span> <span data-translate="price_1">za osobu/noc - pobyt na 1
                         noc</span>
                 </div>
                 <div class="price_tag">
@@ -185,6 +187,8 @@ function create_app_title(string $title, int ...$capacity)
                         rokov)</span>
                 </div>
             </div>
+            <div class="price_tag" data-translate="holiday_pricing">
+                Upozornenie: Cena pobytu počas Vianoc a Silvestra je 35 € / osoba / noc (dieťa 25 €)</div>
         </div>
         <!-- Parking -->
         <div class="general_container">
